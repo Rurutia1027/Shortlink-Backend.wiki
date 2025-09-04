@@ -12,6 +12,9 @@
 
 <img width="506" height="518" alt="Screenshot 2025-09-04 at 19 18 55" src="https://github.com/user-attachments/assets/bbc8da37-8bd7-4729-90b6-4ea48fa0bcb9" />
 
+<img width="583" height="523" alt="Screenshot 2025-09-04 at 19 56 27" src="https://github.com/user-attachments/assets/0dbc68d0-ce77-47e0-b0f7-a7e204a8efe6" />
+
+
 ### Key Points of DDD 
 - DTOs centralized in a shared module 
 - Controllers thin, only HTTP/adaptor layer 
